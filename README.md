@@ -85,3 +85,4 @@ The testbench exercises:
 6. Write attempts while full
 7. Simultaneous read and write
 8. Reading the remaining entries
+# Synchronous-FIFO-Verilog
