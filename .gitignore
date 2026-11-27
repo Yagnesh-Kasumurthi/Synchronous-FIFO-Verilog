@@ -1,0 +1,15 @@
+# Simulation outputs
+*.vcd
+*.vvp
+*.out
+fifo_sim
+
+# macOS files
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+
+# Build outputs
+build/
