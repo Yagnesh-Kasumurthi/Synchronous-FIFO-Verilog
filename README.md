@@ -70,7 +70,7 @@ The simulation prints reset, read, write, full, empty, and overflow/underflow ch
 View the waveform with GTKWave:
 
 ```sh
-gtkwave simulation/fifo_wave.vcd
+Vaporview simulation/fifo_wave.vcd
 ```
 
 ## Test Coverage
